@@ -9,7 +9,7 @@ def calcular_probabilidad_sistema_vacio(lam, mu, k):
     
     p = lam / mu
 
-    if p < k or k <= 0:
+    if p > k or k <= 0:
         raise ValueError("El sistema no cumple la condición de estabilidad")
 
     # Sumatoria desde n=0 hasta n=k-1
