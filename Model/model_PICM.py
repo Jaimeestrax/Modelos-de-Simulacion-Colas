@@ -193,8 +193,8 @@ Calculo de los costos diarios
 def calcular_costos_diarios(lam, mu, k, cte, cts, ctse, cs, hora_laborable):
     # lam y mu debe estar en cliente/hora
 
-    w = calcular_tiempo_esperado_sistema(lam, mu)
-    wq = calcular_tiempo_esperado_cola(lam, mu)
+    w = calcular_tiempo_esperado_sistema(lam, mu, k)
+    wq = calcular_tiempo_esperado_cola(lam, mu, k)
 
     ctte = lam * hora_laborable * wq * cte
     ctts = lam * hora_laborable * w * cts
